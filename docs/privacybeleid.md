@@ -2,11 +2,11 @@
 
 Dit privacybeleid geldt voor de Android-app Tuinmaatje, in andere talen Plotmate (hierna: "de app"), gemaakt door Bas de Louw onder de naam bdlsoft (hierna: "wij" of "ons"). De app helpt je je moestuin te plannen: zaaien, verzorgen, oogsten en ziekten herkennen.
 
-## Wie is verantwoordelijk
-Verantwoordelijk voor de verwerking van je gegevens (de "verwerkingsverantwoordelijke" in de AVG) is:
-
-**Bas de Louw**, die de app als particulier maakt onder de naam bdlsoft (geen bedrijf, niet ingeschreven bij de Kamer van Koophandel).
+## Wie zijn wij
+De app wordt gemaakt door **Bas de Louw**, als particulier, onder de naam bdlsoft (geen bedrijf, niet ingeschreven bij de Kamer van Koophandel).
 E-mail: **tuinmaatje.feedback@gmail.com**; ook voor privacyverzoeken (zie hoofdstuk 9).
+
+Wat je in de app invult en wat op je telefoon blijft, beheer je zelf: wij kunnen er niet bij en zijn er niet verantwoordelijk voor. De AVG vraagt wel dat we zeggen wie verantwoordelijk is voor de weinige gegevens die bij ons terechtkomen: de foto's die je zelf instuurt en de reacties die je ons stuurt. Dat is Bas de Louw (de "verwerkingsverantwoordelijke" in de AVG). Voor wat andere diensten doen met wat de app hun vraagt, zoals de weerdiensten, Kindwise, Google Play, GitHub en Wikimedia, geldt hun eigen privacybeleid.
 
 ## 1. In het kort
 - Je hebt **geen account** nodig.
