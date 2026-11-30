@@ -2,6 +2,12 @@
 
 Dit privacybeleid geldt voor de Android-app Tuinmaatje, in andere talen Plotmate (hierna: "de app"), gemaakt door bdlsoft (hierna: "wij" of "ons"). De app helpt je je moestuin te plannen: zaaien, verzorgen, oogsten en ziekten herkennen.
 
+## Wie is verantwoordelijk
+Verantwoordelijk voor de verwerking van je gegevens (de "verwerkingsverantwoordelijke" in de AVG) is:
+
+**bdlsoft**, de maker van de app.
+E-mail: **tuinmaatje.feedback@gmail.com**; ook voor privacyverzoeken (zie hoofdstuk 9).
+
 ## 1. In het kort
 - Je hebt **geen account** nodig.
 - Je tuin, je planten, je notities en je foto's worden **alleen op je eigen telefoon** bewaard.
@@ -42,7 +48,23 @@ Via *Reactie geven* kun je ons een oordeel, een vraag of een fout sturen. Dat ga
 **Aankopen (Plus)**
 Plus koop je via Google Play. De betaling loopt volledig via Google; wij krijgen geen betaalgegevens. De app vraagt Google Play alleen of Plus is gekocht.
 
-## 4. Toestemmingen op je telefoon
+## 4. Waarom, op welke grond en hoe lang
+Per doel: welke gegevens, op welke grond uit de AVG (artikel 6 lid 1) en hoe lang ze bewaard worden.
+
+| Doel | Gegevens | Grondslag | Bewaren |
+|---|---|---|---|
+| Weer en vorstdata | je locatie, afgerond op ongeveer 1 km | nodig voor de functie die je gebruikt, volgens de gebruiksvoorwaarden (b: overeenkomst) | wij bewaren niets; de weerdienst beantwoordt alleen de vraag |
+| Herkenningsmodel en voorbeeldfoto's downloaden | je IP-adres, zoals bij elke website | gerechtvaardigd belang: zonder download werkt de app niet (f) | wij bewaren niets; GitHub en Wikimedia volgens hun eigen beleid |
+| Online diagnose met je eigen sleutel | de foto en je afgeronde locatie | toestemming: je stelt het zelf in (a) | wij bewaren niets; Kindwise volgens zijn eigen beleid |
+| Foto's insturen | de foto zonder EXIF, gewas en probleem, maand, app-versie, taal, willekeurig nummer | toestemming (a), altijd in te trekken | zie hoofdstuk 7 |
+| Reactie geven | wat je zelf invult | toestemming (a) | hooguit twee jaar |
+| Plus kopen | of Plus gekocht is (via Google Play) | overeenkomst (b) | wij bewaren niets; Google Play volgens zijn eigen beleid |
+
+Je toestemming kun je altijd intrekken: voor foto's insturen in de app bij **Instellingen → Help het model verbeteren**, voor de online diagnose door je sleutel te wissen, en verder door ons te mailen. Wat al verwerkt is, blijft daarbij rechtmatig. Wij nemen geen besluiten over jou die alleen door een computer worden genomen en profileren je niet.
+
+**Buiten de EU.** NASA POWER staat in de Verenigde Staten; je afgeronde locatie gaat daar rechtstreeks vanaf je telefoon heen. Google kan gegevens van formulieren en opslag ook buiten de EU verwerken; Google gebruikt daarvoor de standaardcontractbepalingen van de Europese Commissie en het EU-VS-gegevensprivacykader.
+
+## 5. Toestemmingen op je telefoon
 - **Camera**: om een foto van een plant te maken voor de diagnose.
 - **Locatie** (bij benadering of precies): voor het weer en de vorstdata. De locatie wordt afgerond voordat ze de telefoon verlaat.
 - **Meldingen**: voor herinneringen om te zaaien, water te geven of te oogsten. Die worden op je telefoon zelf gemaakt.
@@ -50,27 +72,41 @@ Plus koop je via Google Play. De betaling loopt volledig via Google; wij krijgen
 
 Je kunt elke toestemming weigeren of later intrekken in de instellingen van je telefoon; de rest van de app blijft werken.
 
-## 5. Delen met anderen
+## 6. Delen met anderen
 Wij verkopen je gegevens niet en delen ze niet met adverteerders. Diensten die wij gebruiken (Google voor formulieren en opslag, Google Play voor aankopen) verwerken gegevens alleen namens ons.
 
-## 6. Bewaren
+## 7. Bewaren
 - Gegevens op je telefoon blijven daar tot je ze verwijdert of de app verwijdert.
 - Reacties bewaren we zolang dat nodig is om ze af te handelen, en hooguit twee jaar.
-- Ingestuurde foto's bewaren we zolang ze nuttig zijn voor het trainen van het model.
+- Ingestuurde foto's bewaren we zolang we het herkenningsmodel ermee trainen, en uiterlijk vijf jaar na het insturen; daarna verwijderen we ze. Foto's die we niet kunnen gebruiken (geen plant, onscherp, of met een herkenbaar persoon, een kenteken of een huisnummer erop) verwijderen we zodra we ze bij het nakijken tegenkomen, en uiterlijk drie maanden na het insturen. Een model dat al met een foto getraind is, blijft bestaan; de foto zelf zit daar niet in.
 
-## 7. Kinderen
+## 8. Kinderen
 De app is niet speciaal bedoeld voor kinderen jonger dan 13 jaar, en wij verzamelen niet bewust gegevens van kinderen.
 
-## 8. Je rechten
-Op grond van de AVG kun je ons vragen welke gegevens we van je hebben, en om die te verbeteren of te verwijderen. Omdat we bijna niets over je weten, gaat dat meestal alleen over een reactie die je hebt gestuurd of een foto die je hebt ingestuurd. Ben je het niet eens met hoe wij met je gegevens omgaan, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.
+## 9. Je rechten en hoe je een verzoek doet
+Op grond van de AVG mag je ons vragen:
+- welke gegevens we van je hebben (inzage);
+- om ze te verbeteren of aan te vullen;
+- om ze te verwijderen;
+- om de verwerking te beperken;
+- om ze te krijgen in een gangbaar bestand (overdraagbaarheid);
+- en je mag bezwaar maken tegen een verwerking op grond van gerechtvaardigd belang.
 
-## 9. Beveiliging
+Omdat we bijna niets over je weten, gaat het meestal over een reactie die je hebt gestuurd of een foto die je hebt ingestuurd.
+
+**Zo doe je een verzoek.** Mail naar **tuinmaatje.feedback@gmail.com** met als onderwerp *Privacyverzoek*. Schrijf erbij wat je wilt. Gaat het om een ingestuurde foto, noem dan de datum en het gewas; ingestuurde foto's zijn anoniem, dus alleen zo kunnen we ze terugvinden. Gaat het om een reactie, noem dan de datum en het e-mailadres of de naam die je invulde.
+
+We vragen niet meer gegevens dan nodig om je verzoek te vinden. We antwoorden binnen een maand. Is een verzoek ingewikkeld, dan laten we binnen die maand weten dat we meer tijd nodig hebben; hooguit twee maanden extra. Een verzoek kost niets.
+
+Ben je het niet eens met hoe wij met je gegevens omgaan, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl), of bij de toezichthouder in het land waar je woont.
+
+## 10. Beveiliging
 Alle verbindingen van de app gaan versleuteld (https). Gegevens op je telefoon zijn zo veilig als je telefoon zelf: houd hem up-to-date en beveiligd met een code.
 
-## 10. Wijzigingen
+## 11. Wijzigingen
 Als de app verandert, passen we dit beleid aan. De datum hieronder laat zien wanneer dat voor het laatst gebeurde.
 
-## 11. Contact
+## 12. Contact
 Vragen over dit privacybeleid of de app? Mail naar **tuinmaatje.feedback@gmail.com**. In de app staat dit adres ook onder Instellingen → Over Tuinmaatje.
 
-*Laatst bijgewerkt: 9 november 2026.*
+*Laatst bijgewerkt: 30 november 2026.*
